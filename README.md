@@ -14,7 +14,7 @@
 
 - 📫 How to reach me **hariomkhonde@gmail.com**
 
-- ⚡ Fun fact **Finding One Suggest me**
+- ⚡ Fun fact **Don't have one**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
